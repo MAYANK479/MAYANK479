@@ -6,9 +6,9 @@
   
   <br><br>
   
-  <a href="https://github.com/MAYANK479"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/MAYANK479"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>&nbsp;
   <!-- TODO: Add LinkedIn URL -->
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;
   <!-- TODO: Add professional email -->
   <a href="#"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <!-- TODO: Add Portfolio URL if available -->
@@ -129,12 +129,7 @@ Comparative deepfake detection study evaluating multiple deep learning architect
 ## 📈 GitHub Activity
 
 I am actively building, learning, and tracking my development progress here on GitHub. 
-*My contribution graph speaks for my consistency!*
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MAYANK479&show_icons=true&theme=transparent&hide_border=true&title_color=00D9FF&text_color=8b949e&icon_color=00FF87" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MAYANK479&theme=transparent&hide_border=true&title_color=00D9FF&text_color=8b949e&icon_color=00FF87&sideNums=8b949e&sideLabels=8b949e&ring=00D9FF&fire=00FF87&currStreakNum=00D9FF" alt="GitHub Streak" width="48%" />
-</div>
+*My contribution graph below speaks for my consistency!*
 
 ---
 
